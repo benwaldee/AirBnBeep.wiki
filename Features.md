@@ -1,6 +1,7 @@
 
 AirBnBeep Features
 * Spots (full CRUD)
-* Bookings (full CRUD)
+* Reviews (full CRUD)
+* Bookings (partial CRUD)
 
 
