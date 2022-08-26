@@ -1,9 +1,3 @@
-# AirBnB Clone
-
-## Database Schema Design
-
-![airbnb-database-schema](./airbnb_dbdiagram.png)
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
